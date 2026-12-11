@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Dule
 
-<!--
-**abdbell25-ship-it/abdbell25-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical and electronics engineer (HND, Power) based in Abuja, Nigeria. Moving into data analysis and quantitative research.
 
-Here are some ideas to get you started:
+## What I work on
+- Backtesting trading ideas with pre-registered specs, real costs and sealed holdouts
+- Python for data analysis (learning in public)
+- Hardware background: built two DIY Arduino robots
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## How I work
+Write the spec first, include costs, kill what fails, never retune on the same data.
+
+## Learning now
+Python for Everybody, QuantConnect, Ernest Chan's *Quantitative Trading*
+
+Open to data analyst roles.
